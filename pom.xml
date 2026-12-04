@@ -6,6 +6,12 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>quarkus</packaging>
 
+    <name>Hortavante — API</name>
+    <description>
+        API REST da plataforma Hortavante, destinada à gestão de
+        negócios de horticultura, contemplando sistemas de cultivo
+        hidropônico e em solo.
+    </description>
     <properties>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <maven.compiler.release>25</maven.compiler.release>
